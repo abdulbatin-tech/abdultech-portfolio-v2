@@ -440,6 +440,136 @@ section h2 {
     color: #000000;
 }
 
+/* Training Tracker */
+.training-tracker {
+    background-color: #000000;
+}
+
+.tracker-layout {
+    display: grid;
+    grid-template-columns: minmax(260px, 360px) 1fr;
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.tracker-form,
+.tracker-results {
+    background-color: #1a1a1a;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 2rem;
+}
+
+.tracker-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.tracker-form label {
+    color: var(--text-dark);
+    font-weight: 600;
+    margin-top: 0.5rem;
+}
+
+.tracker-form input,
+.tracker-form textarea {
+    width: 100%;
+    border: 1px solid #555555;
+    border-radius: 5px;
+    padding: 0.75rem;
+    background-color: #0f0f0f;
+    color: var(--text-dark);
+    font: inherit;
+    resize: vertical;
+}
+
+.tracker-form input:focus,
+.tracker-form textarea:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 1px;
+}
+
+.tracker-form .btn {
+    margin-top: 1rem;
+}
+
+.tracker-summary {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.tracker-stat {
+    background-color: #0f0f0f;
+    border-left: 4px solid var(--accent-football);
+    padding: 1rem;
+}
+
+.tracker-stat strong,
+.tracker-stat span {
+    display: block;
+}
+
+.tracker-stat strong {
+    color: var(--accent-football);
+    font-size: 1.8rem;
+}
+
+.tracker-stat span {
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+.session-list {
+    display: grid;
+    gap: 1rem;
+}
+
+.session-item {
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1rem;
+}
+
+.session-item:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+.session-item h3 {
+    color: var(--text-dark);
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+}
+
+.session-item p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+}
+
+.session-meta {
+    color: var(--accent-football);
+    font-size: 0.85rem;
+}
+
+.delete-session {
+    background: none;
+    border: 0;
+    color: #ff7070;
+    cursor: pointer;
+    float: right;
+    font: inherit;
+    font-size: 0.85rem;
+}
+
+.empty-state {
+    color: var(--text-light);
+    text-align: center;
+}
+
 /* Footer */
 .footer {
     background-color: #000000;
@@ -515,7 +645,8 @@ section h2 {
     .projects-grid,
     .skills-grid,
     .learnings-grid,
-    .football-stats {
+    .football-stats,
+    .tracker-layout {
         grid-template-columns: 1fr;
     }
 }
